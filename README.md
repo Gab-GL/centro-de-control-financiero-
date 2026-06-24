@@ -1,0 +1,1 @@
+FinanData es una aplicación web orientada a la gestión de finanzas personales que permite a los usuarios registrar movimientos financieros, clasificarlos en categorías y consultar reportes sobre sus hábitos de consumo.
